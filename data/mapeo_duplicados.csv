@@ -1,0 +1,18 @@
+submission_id,fecha_envio,nombre_original,recurso_id,nombre_canonico,es_mas_reciente,descartar
+S0001,2022-07-14,Comedor Solidario Norte,comedor_norte,Comedor Solidario Norte,False,False
+S0002,2022-07-27,Peluqueria Solidaria,peluqueria_solidaria,Peluquería Solidaria,False,False
+S0003,2023-06-29,COMEDOR SOLIDARIO NORTE,comedor_norte,Comedor Solidario Norte,False,False
+S0004,2023-07-13,Peluquería solidaria (sin actividad),peluqueria_solidaria,Peluquería Solidaria,True,False
+S0005,2023-08-07,Espai Higiene Centre,duchas_centro,Espacio de Higiene del Centro,False,False
+S0006,2023-09-16,Espai Dones Exemple,espacio_mujeres,Espacio Mujeres de Ejemplo,False,False
+S0007,2024-05-06,Centre de Dia Sud,centro_dia_sur,Centro de Día Sur,True,False
+S0008,2026-03-11,Comedor Solidari Nord,comedor_norte,Comedor Solidario Norte,True,False
+S0009,2026-03-20,Albergue del Mar,albergue_mar,Albergue del Mar,True,False
+S0010,2026-03-27,CONSIGNA DEL RAVAL,consigna_raval,Consigna del Raval,True,False
+S0011,2026-04-02,Espacio de Higiene del Centro,duchas_centro,Espacio de Higiene del Centro,True,False
+S0012,2026-04-08,SIS,sis,SIS - Servei d'Inserció Social,True,False
+S0013,2026-04-24,Assessoria Jurídica Exemple,asesoria_juridica,Asesoría Jurídica de Ejemplo,True,False
+S0014,2026-05-14,Espacio Mujeres de Ejemplo,espacio_mujeres,Espacio Mujeres de Ejemplo,True,False
+S0015,2026-05-19,CUESB,cuesb,CUESB - Centre d'Urgències i Emergències Socials de Barcelona,True,False
+S0016,2026-05-19,SAIER,saier,"SAIER - Servei d'Atenció a Immigrants, Emigrants i Refugiats",True,False
+S0017,2023-07-10,Prova,test,Prova,True,True

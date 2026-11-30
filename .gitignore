@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.DS_Store
+.venv/
+# private log of removed personal emails
+data/interno/
+output/
+data/guia_ids.csv

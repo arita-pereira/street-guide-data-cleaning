@@ -1,0 +1,20 @@
+submission_id,categoria,categoria_nombre,acceso,tipo,horario,detalle,como_cita,animales,observaciones,mujeres_texto,mujeres,animales_texto,cita_texto,cita_previa,fecha_ultima_revision,mujeres_detalle,lista_espera,requisitos,tarjeta_sanitaria,nombre,version,entidad_key
+S0001,alimentacion,Alimentación,directo,,Dilluns a divendres de 13 a 15h,Plat calent · Es pot menjar dins,,,,,,,No,False,2022-07-14,,,,,Comedor Solidario Norte,1,comedor solidario norte
+S0002,higiene,"Higiene (duchas, ropero, lavandería)",directo,,Dilluns de 10 a 13h,Tall de cabell,,,,,,,No,False,2022-07-27,,,,,Peluqueria Solidaria,1,peluqueria solidaria
+S0003,alimentacion,Alimentación,directo,,De dilluns a divendres de 13 a 15 h,Plat calent · Es pot menjar dins,,,,,,,No,False,2023-06-29,,,,,COMEDOR SOLIDARIO NORTE,2,comedor solidario norte
+S0004,higiene,"Higiene (duchas, ropero, lavandería)",directo,,,Tall de cabell,,,,,,,No,False,2023-07-13,,,,,Peluquería solidaria (sin actividad),2,peluquería solidaria (sin actividad)
+S0005,higiene,"Higiene (duchas, ropero, lavandería)",directo,,Dimarts i dijous de 9 a 12h,Dutxes,,,,,,,No,False,2023-08-07,,,,,Espai Higiene Centre,1,espai higiene centre
+S0006,asesoramiento,Asesoramiento,directo,,Dilluns a dijous de 10 a 14 h,Acompanyament i orientació,Escriure a ejemplo.voluntaria@gmail.com,,,"Si, és una entitat d'atenció a les dones",True,,No,False,2023-09-16,,,,,Espai Dones Exemple,1,espai dones exemple
+S0007,alimentacion,Alimentación,directo,,Esmorzar de 8 a 10 h,Esmorzar,,,,,,,No,False,2024-05-06,,,,,Centre de Dia Sud,1,centre de dia sud
+S0007,servicios_sociales,Servicios sociales,directo,Servei d'Inserció Social (SIS),,,,,,,,,No,False,2024-05-06,,,,,Centre de Dia Sud,1,centre de dia sud
+S0008,alimentacion,Alimentación,directo,,De dilluns a dissabte de 13 a 15 h,Plat calent · Es pot menjar dins,,,,,,,No,False,2026-03-11,,,,,Comedor Solidari Nord,3,comedor solidari nord
+S0009,dormir,Dormir,directo,,Cada dia de 20 a 8 h,Places limitades,,,,,,,No,False,2026-03-20,,,,,Albergue del Mar,1,albergue del mar
+S0009,descansar,Descansar,directo,,Cada dia de 10 a 18 h,Sala de descans,,,,,,,No,False,2026-03-20,,,,,Albergue del Mar,1,albergue del mar
+S0010,consigna,Consigna,directo,,Cada dia de 9 a 20 h,Guardar motxilles i documents,,False,,,,"No, però l'animal es pot quedar a la porta","No, però caldrà parlar prèviament amb un educador/a",False,2026-03-27,,,,,CONSIGNA DEL RAVAL,1,consigna del raval
+S0011,higiene,"Higiene (duchas, ropero, lavandería)",directo,,Dimarts i dijous de 9 a 12 h,Rober i bugaderia,,,,,,,No,False,2026-04-02,,,,,Espacio de Higiene del Centro,2,espacio de higiene del centro
+S0011,otros,Otros,directo,,Divendres de 10 a 13 h,Servei de dutxes amb cita prèvia els divendres,,,,,,,"Sí, cal trucar abans",True,2026-04-02,,,,,Espacio de Higiene del Centro,2,espacio de higiene del centro
+S0012,servicios_sociales,Servicios sociales,directo,Servei d'Inserció Social (SIS),,,,,,,,,No,False,2026-04-08,,,,,SIS,1,sis
+S0013,asesoramiento,Asesoramiento,derivacion,,Dimecres de 16 a 19 h,Assessorament legal,,,,,,,No,False,2026-04-24,,,,,Assessoria Jurídica Exemple,1,assessoria jurídica exemple
+S0014,asesoramiento,Asesoramiento,directo,,Dilluns a dijous de 10 a 14 h,Acompanyament i orientació,Escriure a info@ejemplo-mujeres.org o a ejemplo.voluntaria@gmail.com,,,"Si, és una entitat d'atenció a les dones",True,,No,False,2026-05-14,,,,,Espacio Mujeres de Ejemplo,2,espacio mujeres de ejemplo
+S0015,servicios_sociales,Servicios sociales,directo,Centre d'Urgències i Emergències Socials (CUESB),,,,,,,,,No,False,2026-05-19,,,,,CUESB,1,cuesb
+S0016,servicios_sociales,Servicios sociales,directo,Servei d'Atenció a Immigrants Emigrants i Refugiats (SAIER),,,,,,,,,No,False,2026-05-19,,,,,SAIER,1,saier
