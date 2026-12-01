@@ -7,6 +7,8 @@
 
 The data-cleaning part of a street guide for people experiencing homelessness in Barcelona, built in one day at **Hack the Map**, a solidarity hackathon, for the challenge set by [Arrels Fundació](https://www.arrelsfundacio.org/). This repository holds my scripts, rewired to run on **fictional sample data**, so anyone can run them and see what they do.
 
+![Street Guide Data Cleaning: how the data flows, from the Jotform export through cleaning and review to the JSON for the street guide](assets/data_flow.png)
+
 ## 📋 Project Context
 
 Arrels Fundació publishes a printed street guide: where to sleep, eat, shower, keep your things or get help in Barcelona. Behind it, the data lives in an Excel exported from a Jotform form that volunteers fill in when they call each organisation. Our team (RE:Map) built a back office, a web version of the guide and the data pipeline between them.
